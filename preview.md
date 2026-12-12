@@ -145,6 +145,17 @@ next: false
 <div class="pg">
 <div class="pg__grid">
 <article class="pg__card">
+<a class="pg__cover pg__cover--classic" href="https://ylfq.github.io/three-editor/#/editor" target="_blank" rel="noopener">
+<img class="pg__photo" src="https://z2586300277.github.io/3d-file-server/editor_img/ai-editor.webp" alt="经典编辑器" loading="lazy" />
+<span class="pg__mark">2026</span>
+<span class="pg__big">正式版</span>
+</a>
+<div class="pg__meta">
+<h4 class="pg__name">全面拥抱Ai的编辑器</h4>
+<div class="pg__links"><a href="https://github.com/ylfq/three-editor" target="_blank" rel="noopener">github源码</a></div>
+</div>
+</article>
+<article class="pg__card">
 <a class="pg__cover pg__cover--ai" href="https://z2586300277.github.io/threejs-editor-beta/" target="_blank" rel="noopener">
 <img class="pg__photo" src="https://z2586300277.github.io/file-server/images/ai_editor.webp" alt="人工智能三维编辑器" loading="lazy" />
 <span class="pg__mark">2026</span>
